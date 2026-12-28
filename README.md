@@ -23,12 +23,12 @@ Open http://localhost:3000.
 curl -N http://localhost:3000/events/totp
 ```
 
-Example output (the six-digit code changes every 30 seconds):
+Example output (the six-digit code and its expiration timestamp will change every 30 seconds):
 
 ```text
-data: {"code":"123456"}
+data: {"code":"802330","expiresAt":1798428420000}
 
-data: {"code":"804219"}
+data: {"code":"002936","expiresAt":1798428450000}
 ```
 
 ### Verify a code
